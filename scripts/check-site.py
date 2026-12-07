@@ -88,6 +88,9 @@ for file, p in pages.items():
         else:
             p.assets.append(urlsplit(image_url).path)
     for link in p.links + p.assets:
+        # Vercel serves this script at the edge after Web Analytics is enabled.
+        if link == '/_vercel/insights/script.js' and link in p.assets:
+            continue
         u = urlsplit(link)
         if u.scheme or u.netloc:
             continue
