@@ -6,6 +6,7 @@
   "outputDirectory": "dist",
   "trailingSlash": true,
   "rewrites": [
+    { "source": "/sitemap-pages.xml", "destination": "/sitemap.xml" },
     { "source": "/favicon.ico", "destination": "/assets/favicon.svg" }
   ],
   "redirects": [
