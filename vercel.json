@@ -5,6 +5,9 @@
   "installCommand": "",
   "outputDirectory": "dist",
   "trailingSlash": true,
+  "rewrites": [
+    { "source": "/favicon.ico", "destination": "/assets/favicon.svg" }
+  ],
   "redirects": [
     {
       "source": "/:path*",
