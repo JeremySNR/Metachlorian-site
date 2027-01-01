@@ -2,7 +2,7 @@
 
 A static, responsive marketing site for [Metachlorian](https://github.com/JeremySNR/Metachlorian), with direct desktop downloads, an illustrated cinematic hero, local sample-library interactions, actual product screenshots, and four practical guides covering video search and the Photos/Lightroom Classic desktop preview.
 
-Production origin: **https://www.metachlorian.xyz**. The apex domain redirects to this primary hostname in Vercel.
+Production origin: **https://metachlorian.jezshipsstuff.xyz**. Both previous hostnames use page-specific redirects in vercel.json. Keep each connected to production without a separate domain redirect.
 
 ## Run locally
 
@@ -45,7 +45,7 @@ Five static HTML routes, unique titles/descriptions/canonicals, SoftwareApplicat
 
 The initial artwork has responsive WebP variants (~85 KB mobile, ~257 KB desktop). Fonts are self-hosted; images below the fold are lazy loaded. The site's JavaScript compresses to roughly 3.5 KB gzip. Reduced motion is respected. Real-world Core Web Vitals still need measurement on the public deployment with actual traffic.
 
-The Vercel deployment uses `https://www.metachlorian.xyz` as the canonical origin. Canonical/Open Graph URLs, structured data, guide generation, sitemap and robots.txt use that origin consistently. Submit `https://www.metachlorian.xyz/sitemap.xml` in Search Console once ownership is verified and the domain serves the public site. Cache headers use a short asset lifetime because filenames are not content-hashed. Keep any Search Console verification file or tag in place after verification.
+The Vercel deployment uses `https://metachlorian.jezshipsstuff.xyz` as the canonical origin. Canonical/Open Graph URLs, structured data, guide generation, sitemap and robots.txt use that origin consistently. Submit `https://metachlorian.jezshipsstuff.xyz/sitemap.xml` in Search Console once ownership is verified and the domain serves the public site. Cache headers use a short asset lifetime because filenames are not content-hashed. Keep any Search Console verification file or tag in place after verification.
 
 ## Art and attribution
 

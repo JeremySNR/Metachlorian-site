@@ -8,7 +8,7 @@ import sys
 import xml.etree.ElementTree as ET
 
 root = Path(__file__).resolve().parents[1] / 'dist'
-origin = 'https://www.metachlorian.xyz'
+origin = 'https://metachlorian.jezshipsstuff.xyz'
 
 class Page(HTMLParser):
     def __init__(self):

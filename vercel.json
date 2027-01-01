@@ -10,10 +10,20 @@
     { "source": "/favicon.ico", "destination": "/assets/favicon.svg" }
   ],
   "redirects": [
+    {"source": "/", "has": [{"type": "host", "value": "metachlorian\\.xyz"}], "destination": "https://metachlorian.jezshipsstuff.xyz/", "permanent": true},
+    {"source": "/", "has": [{"type": "host", "value": "www\\.metachlorian\\.xyz"}], "destination": "https://metachlorian.jezshipsstuff.xyz/", "permanent": true},
+    {"source": "/guides/find-b-roll/", "has": [{"type": "host", "value": "metachlorian\\.xyz"}], "destination": "https://metachlorian.jezshipsstuff.xyz/guides/find-b-roll/", "permanent": true},
+    {"source": "/guides/find-b-roll/", "has": [{"type": "host", "value": "www\\.metachlorian\\.xyz"}], "destination": "https://metachlorian.jezshipsstuff.xyz/guides/find-b-roll/", "permanent": true},
+    {"source": "/guides/self-hosted-video-library/", "has": [{"type": "host", "value": "metachlorian\\.xyz"}], "destination": "https://metachlorian.jezshipsstuff.xyz/guides/self-hosted-video-library/", "permanent": true},
+    {"source": "/guides/self-hosted-video-library/", "has": [{"type": "host", "value": "www\\.metachlorian\\.xyz"}], "destination": "https://metachlorian.jezshipsstuff.xyz/guides/self-hosted-video-library/", "permanent": true},
+    {"source": "/guides/mcp-video-search/", "has": [{"type": "host", "value": "metachlorian\\.xyz"}], "destination": "https://metachlorian.jezshipsstuff.xyz/guides/mcp-video-search/", "permanent": true},
+    {"source": "/guides/mcp-video-search/", "has": [{"type": "host", "value": "www\\.metachlorian\\.xyz"}], "destination": "https://metachlorian.jezshipsstuff.xyz/guides/mcp-video-search/", "permanent": true},
+    {"source": "/guides/lightroom-classic-ai-photo-editing/", "has": [{"type": "host", "value": "metachlorian\\.xyz"}], "destination": "https://metachlorian.jezshipsstuff.xyz/guides/lightroom-classic-ai-photo-editing/", "permanent": true},
+    {"source": "/guides/lightroom-classic-ai-photo-editing/", "has": [{"type": "host", "value": "www\\.metachlorian\\.xyz"}], "destination": "https://metachlorian.jezshipsstuff.xyz/guides/lightroom-classic-ai-photo-editing/", "permanent": true},
     {
       "source": "/:path*",
       "has": [{ "type": "host", "value": "metachlorian\\.vercel\\.app" }],
-      "destination": "https://www.metachlorian.xyz/:path*",
+      "destination": "https://metachlorian.jezshipsstuff.xyz/:path*",
       "permanent": true
     }
   ],

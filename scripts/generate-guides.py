@@ -2,7 +2,7 @@ from pathlib import Path
 import re,json,html
 root=Path(__file__).resolve().parents[1]/'dist'
 home=(root/'index.html').read_text(encoding='utf-8')
-origin='https://www.metachlorian.xyz'
+origin='https://metachlorian.jezshipsstuff.xyz'
 header=re.search(r'<header.*?</header>',home,re.S).group().replace('href="#','href="/#')
 footer=re.search(r'<footer.*?</footer>',home,re.S).group()
 favicon=re.search(r'<link rel="icon"[^>]+>',home).group()
